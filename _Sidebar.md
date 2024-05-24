@@ -1,2 +1,4 @@
 # Test
-[New Minigames][https://github.com/PPGOME/NerdMinigamesEngine/wiki/New-Minigames]
+[New Minigames][newminigames]
+
+[newminigames]: https://github.com/PPGOME/NerdMinigamesEngine/wiki/New-Minigames
