@@ -25,9 +25,9 @@ Fleshed out example, for the survival games minigame:
 Gameplay: Players spawn in a circle at the middle of the map with many chests in the center, as well as around the map. Players must use items from the chests to kill the others and be the last one standing.
 
 Player/Teams:
-            * Max players: 12
-            * Teams: 1
-            * Min/Max: 1/12
+            *Max players: 12
+            *Teams: 1
+            *Min/Max: 1/12
 
 Spawns: The one team will have 12 spawns, one for each player. Players do not respawn.
 
