@@ -11,3 +11,7 @@ If you're just adding to an existing minigame, please read the standards below, 
 We have overarching rules regarding all minigames. These are to keep the server from dying and to also make the player experience as best as we can. Below is what we require all games to comply to.
 
 ### Please note that the server, while running on the latest possible version, mimics 1.8 PvP. Design your games around that instead of 1.9+ PvP.
+
+**Maximum Arena Size**: 150x150? Still deciding, will revisit.
+**Banned Items**: None
+**Banned Blocks**: None
