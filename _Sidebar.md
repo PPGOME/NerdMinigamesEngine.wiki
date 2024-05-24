@@ -1,7 +1,7 @@
 # M.Nerd.nu Engine Wiki
 * [Home][home]
 * [Getting Started][gettingstarted]
- * [New Minigames][newminigames]
+    * [New Minigames][newminigames]
 
 [home]: https://github.com/PPGOME/NerdMinigamesEngine/wiki
 [gettingstarted]: https://github.com/PPGOME/NerdMinigamesEngine/wiki/Getting-Started
