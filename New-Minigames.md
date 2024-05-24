@@ -1,5 +1,7 @@
 If looking to make a new minigame, please first inform a team leader. The following information must be submitted:
 
+***
+
 Gameplay: How the game will be played, the end goal, how to get there, etc.
 
 Players/Teams: Max number of players? How many teams? Min/max amount of players on each team?
@@ -14,7 +16,11 @@ Storage: If the minigame involves the storage module, describe how it will be us
 
 Tech notes: Do you need a new kind of objective? Describe it. What other tech hurdles do you have?
 
+***
+
 Fleshed out example, for the survival games minigame:
+
+***
 
 Gameplay: Players spawn in a circle at the middle of the map with many chests in the center, as well as around the map. Players must use items from the chests to kill the others and be the last one standing.
 
