@@ -23,4 +23,6 @@ From there, open the arena GUI again and click the green wool, then input a name
 ![image](https://github.com/PPGOME/NerdMinigamesEngine/assets/67039523/ed0a014f-7dd8-43b9-8217-41edfca63697)
 
 
-Once typed in, click the green glass to confirm. Your arena is now in the system!
+Once typed in, click the green glass to confirm. Your arena is now in the system! Open the GUI again and you should see your arena at the end of the list. The list is organized by age, not alphabetically. Once you find your arena's button, click on it and you'll be welcomed to the arena editing GUI. Every section after this will be about one of these buttons.
+
+![image](https://github.com/PPGOME/NerdMinigamesEngine/assets/67039523/c44eb56d-1808-407c-9e83-e77da1c9c13a)
