@@ -24,3 +24,4 @@
 [storage]: https://github.com/PPGOME/NerdMinigamesEngine/wiki/Storage
 [arenaoptions]: https://github.com/PPGOME/NerdMinigamesEngine/wiki/Arena-Options
 [armour]: https://github.com/PPGOME/NerdMinigamesEngine/wiki/Armour
+[faq]: https://github.com/PPGOME/NerdMinigamesEngine/wiki/Frequently-Asked-Questions
