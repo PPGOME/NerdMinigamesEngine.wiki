@@ -11,6 +11,7 @@
     * [Storage][storage]
     * [Arena Options][arenaoptions]
     * [Armour][armour]
+* [Frequently Asked Questions][faq]
 
 [home]: https://github.com/PPGOME/NerdMinigamesEngine/wiki
 [gettingstarted]: https://github.com/PPGOME/NerdMinigamesEngine/wiki/Getting-Started
