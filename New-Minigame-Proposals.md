@@ -1,4 +1,4 @@
-If looking to make a new minigame, please first inform a team leader. The following information must be submitted:
+If looking to make a new minigame, please first inform a team lead. The following information must be submitted:
 
 ***
 
